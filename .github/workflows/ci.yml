@@ -9,7 +9,7 @@ on:
 
 env:
   TTYVIEW_REPO: ttyview/ttyview
-  TTYVIEW_REF: v0.2.1   # tab menu/recents/topics/savePins/hydrate-fix (match across workflows)
+  TTYVIEW_REF: v0.2.2   # sends text ending in a multibyte character (match across workflows)
   # Pin the Rust toolchain so "green locally" == "green in CI". Clippy/rustfmt
   # lints are tied to the rustc version; an unpinned `stable` floats with the
   # runner image (it drifted to 1.96 and fired io_other_error while local was
